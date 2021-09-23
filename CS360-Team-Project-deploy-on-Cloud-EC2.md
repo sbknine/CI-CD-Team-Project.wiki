@@ -68,7 +68,8 @@ _gpgkey=https://www.mongodb.org/static/pgp/server-5.0.asc_
 ทำแบบเดียวกันด้านบนใน frontend ด้วย โดย cd frontend/
 
 หลังจากนั้น ทำการเพิ่ม inbound rule โดยเพิ่ม TCP port 3000 เพื่อให้ตรงกับการตั้งค่าของเว็บ
-![inbound rule](https://media.discordapp.net/attachments/820467291393097751/890633841331535972/unknown.png?width=1025&height=334)
+
+![inbound rule](https://media.discordapp.net/attachments/820467291393097751/890637887891193856/unknown.png?width=1025&height=426)
 
 กลับมาที่ ssh เราจะทำการรันเซิฟเวอร์ โดยทำการ import data เข้าไปใน database ก่อน โดย
 * `npm run data:import`
@@ -85,5 +86,7 @@ _gpgkey=https://www.mongodb.org/static/pgp/server-5.0.asc_
 
 แล้วจึง `npm run dev`
 
+
+***
 
 
