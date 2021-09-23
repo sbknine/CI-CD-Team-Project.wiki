@@ -33,17 +33,17 @@
 
 แล้วทำการใส่ข้อมูลไปในไฟล์ ดังนี้
 
-> _[mongodb-org-5.0]_
+_[mongodb-org-5.0]_
 
-> _name=MongoDB Repository_
+_name=MongoDB Repository_
 
-> _baseurl=https://repo.mongodb.org/yum/amazon/2/mongodb-org/5.0/x86_64/_
+_baseurl=https://repo.mongodb.org/yum/amazon/2/mongodb-org/5.0/x86_64/_
 
-> _gpgcheck=1_
+_gpgcheck=1_
 
-> _enabled=1_
+_enabled=1_
 
-> _gpgkey=https://www.mongodb.org/static/pgp/server-5.0.asc_
+_gpgkey=https://www.mongodb.org/static/pgp/server-5.0.asc_
 
 หลังจากนั้นกลับไปที่ folder ของ project เราโดยคำสั่ง
 * `cd /home/ec2-user/`
