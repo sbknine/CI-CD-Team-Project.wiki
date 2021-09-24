@@ -68,6 +68,7 @@ _gpgkey=https://www.mongodb.org/static/pgp/server-5.0.asc_
 
 ทำแบบเดียวกันด้านบนใน frontend ด้วย โดย cd frontend/
 
+# edit inbound rule
 หลังจากนั้น ทำการเพิ่ม inbound rule โดยเพิ่ม TCP port 3000 เพื่อให้ตรงกับการตั้งค่าของเว็บ และ port 80 ไว้ในกรณีที่จะทำการ redirect port
 
 ![inbound rule](https://media.discordapp.net/attachments/820467291393097751/890637887891193856/unknown.png?width=1025&height=426)
