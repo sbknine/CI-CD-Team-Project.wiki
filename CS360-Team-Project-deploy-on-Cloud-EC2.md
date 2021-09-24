@@ -66,7 +66,7 @@ _gpgkey=https://www.mongodb.org/static/pgp/server-5.0.asc_
 แล้วทำการ npm install โดย
 * `npm install`
 
-ทำแบบเดียวกันด้านบนใน frontend ด้วย โดย cd frontend/
+## ทำแบบเดียวกันด้านบนใน frontend ด้วย โดย cd frontend/
 
 # edit inbound rule
 หลังจากนั้น ทำการเพิ่ม inbound rule โดยเพิ่ม TCP port 3000 เพื่อให้ตรงกับการตั้งค่าของเว็บ และ port 80 ไว้ในกรณีที่จะทำการ redirect port
