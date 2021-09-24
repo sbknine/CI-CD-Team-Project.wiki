@@ -73,6 +73,7 @@ _gpgkey=https://www.mongodb.org/static/pgp/server-5.0.asc_
 
 ![inbound rule](https://media.discordapp.net/attachments/820467291393097751/890637887891193856/unknown.png?width=1025&height=426)
 
+# import data ไปยัง database และ run web server
 หลังจากนั้นทำการ reboot เครื่อง ec2 แล้วกลับมาเชื่อมต่อที่ ssh เราจะทำการรันเซิฟเวอร์ โดยทำการ import data เข้าไปใน database ก่อนโดยเข้าไปใน folder project 
 * `cd CS360_TeamProject/`
 * `npm run data:import`
