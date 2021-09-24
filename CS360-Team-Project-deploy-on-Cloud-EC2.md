@@ -45,7 +45,7 @@ _enabled=1_
 
 _gpgkey=https://www.mongodb.org/static/pgp/server-5.0.asc_
 
-หลังจากนั้นกลับไปที่ folder ของ project เราโดยคำสั่ง
+หลังจากนั้นกลับไปที่ ec2-user โดยคำสั่ง
 * `cd /home/ec2-user/`
 
 แล้วทำการติดตั้ง mongoDB โดย
