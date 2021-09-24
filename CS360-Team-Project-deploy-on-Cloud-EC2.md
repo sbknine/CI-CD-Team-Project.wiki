@@ -24,6 +24,7 @@
 
 ![git clone](https://media.discordapp.net/attachments/820467291393097751/890621320495243294/unknown.png?width=918&height=480)
 
+# ติดตั้ง mongoDB
 หลังจากนั้นทำการติดตั้ง MongoDB โดยทำการสร้างไฟล์ใน directory /etc/yum.repos.d/ โดย
 * `cd /etc/yum.repos.d/`
 
