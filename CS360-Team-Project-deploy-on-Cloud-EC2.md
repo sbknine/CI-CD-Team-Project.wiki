@@ -77,7 +77,6 @@ _gpgkey=https://www.mongodb.org/static/pgp/server-5.0.asc_
 
 # import data ไปยัง database และ run web server
 ทำการ import data เข้าไปใน database ก่อนโดยเข้าไปใน folder project 
-* `cd CS360_TeamProject/`
 * `npm run data:import`
 
 ![data import ](https://media.discordapp.net/attachments/820467291393097751/890635243386716191/unknown.png?width=918&height=480)
