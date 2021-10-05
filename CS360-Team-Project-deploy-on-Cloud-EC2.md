@@ -86,7 +86,7 @@ _gpgkey=https://www.mongodb.org/static/pgp/server-5.0.asc_
 
 ![run server](https://media.discordapp.net/attachments/820467291393097751/890635447561236490/unknown.png?width=918&height=480)
 
-มีอีกวิธีที่เราสามารถเข้าเว็บได้โดยไม่ต้องใส่ port :3000 ด้านหลัง โดยจะเป็นการใช้ คำสั่งให้ redirect port ตอนเข้าเว็บ เมื่อเรียกใช้จะ redirect จาก port 80 ไปยัง port 3000 โดย
+// มีอีกวิธีที่เราสามารถเข้าเว็บได้โดยไม่ต้องใส่ port :3000 ด้านหลัง โดยจะเป็นการใช้ คำสั่งให้ redirect port ตอนเข้าเว็บ เมื่อเรียกใช้จะ redirect จาก port 80 ไปยัง port 3000 โดย
 * `sudo iptables -t nat -A PREROUTING -i eth0 -p tcp --dport 80 -j REDIRECT --to-port 3000`
 
 แล้วจึง `npm run dev` (ถ้าจะเข้าหน้าเว็บให้เปลี่ยนจาก https:// เป็น http://)
