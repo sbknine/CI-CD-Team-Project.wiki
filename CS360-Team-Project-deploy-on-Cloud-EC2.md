@@ -66,10 +66,8 @@ _gpgkey=https://www.mongodb.org/static/pgp/server-5.0.asc_
 
 ![start mongodb](https://media.discordapp.net/attachments/820467291393097751/890630747084455986/unknown.png?width=918&height=480)
 
-แล้วทำการลบไฟล์ package-lock.json (จำเป็นต้องลบก่อน npm install เนื่องจากถ้าไม่ลบจะไม่สามารถลง react-scripts ได้) โดย
+แล้วทำการลบไฟล์ package-lock.json (จำเป็นต้องลบก่อน npm install เนื่องจากถ้าไม่ลบจะไม่สามารถลง react-scripts ได้) แล้วทำการ npm install โดย
 * `sudo rm -rf package-lock.json`
-
-แล้วทำการ npm install โดย
 * `npm install`
 
 ## !!!! ทำแบบเดียวกันด้านบนตั้งแต่ลบไฟล์ใน frontend ด้วย โดย cd frontend/ !!!!
