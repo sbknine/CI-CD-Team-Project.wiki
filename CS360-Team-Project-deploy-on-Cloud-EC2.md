@@ -80,7 +80,7 @@ _gpgkey=https://www.mongodb.org/static/pgp/server-5.0.asc_
 
 ![data import ](https://media.discordapp.net/attachments/820467291393097751/890635243386716191/unknown.png?width=918&height=480)
 
-แล้วเปิด server โดย  (วิธีนี้จะเป็นการเชื่อมต่อโดย port 3000 โดยจะต้องใส่ :3000 ต่อท้าย url)
+แล้วเปิด server โดย  (วิธีนี้จะเป็นการเชื่อมต่อโดย port 3000 โดยจะต้องใส่ :3000 ต่อท้าย url ถ้าจะเข้าหน้าเว็บให้เปลี่ยนจาก https:// เป็น http://)
 * `npm run dev`
 
 ![run server](https://media.discordapp.net/attachments/820467291393097751/890635447561236490/unknown.png?width=918&height=480)
