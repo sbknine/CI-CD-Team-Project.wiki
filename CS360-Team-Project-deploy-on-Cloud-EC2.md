@@ -70,8 +70,18 @@ _gpgkey=https://www.mongodb.org/static/pgp/server-5.0.asc_
 * `sudo rm -rf package-lock.json`
 * `npm install`
 
-## !!!! ทำแบบเดียวกันด้านบนตั้งแต่ลบไฟล์ใน frontend ด้วย โดย cd frontend/ !!!!
+ต่อมาจะทำการเข้าไปแก้ไข script ใน frontend โดยทำการลบไฟล์ package-lock.json แล้ว npm install เหมือนก่อนหน้าโดย
+* `cd frontend/`
+* `sudo rm -rf package-lock.json`
+* `npm install`
+แล้วถัดมาจะทำการแก้ไข script ในไฟล์ package.json โดย
+* `sudo nano package.json`
+แล้วทำการแก้ script ในหัวข้อ start เป็น "start": "react-scripts --openssl-legacy-provider start" ดังรูป
 
+![data import ](https://media.discordapp.net/attachments/686248509543809217/922766787215519754/unknown.png?width=912&height=480)
+
+และทำการกลับไปยัง root เพื่อเตรียมตัว import data โดย
+* `cd ..`
 
 # import data ไปยัง database และ run web server
 ทำการ import data เข้าไปใน database ก่อนโดยเข้าไปใน folder project 
