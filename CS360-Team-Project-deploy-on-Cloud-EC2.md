@@ -6,7 +6,7 @@
 ![inbound rule](https://media.discordapp.net/attachments/820467291393097751/890637887891193856/unknown.png?width=1025&height=426)
 
 ทำการเชื่อมต่อ ssh ec2 แล้วทำการ update ระบบโดยคำสั่ง
-* `sudo yum -y update`
+* ```sudo yum -y update```
 * `sudo amazon-linux-extras install epel -y`
 
 แล้วทำการติดตั้ง nodejs และ npm
